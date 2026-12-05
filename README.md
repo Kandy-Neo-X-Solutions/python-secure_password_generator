@@ -21,7 +21,7 @@ A simple command-line password generator written in Python. It creates random pa
 2. Run it:
 
    ```bash
-   python secpass.py
+   python secpassV1_1.py
    ```
 
 3. Enter the desired password length when prompted.
@@ -52,7 +52,8 @@ password is too short or too long
 Passwords can contain:
 
 - lowercase Latin letters `a–z`
+- uppercase Latin letters `A–Z`
 - digits `0–9`
-- the symbol `#`
+- symbols `#!@$%^&*_-+=`
 
 
